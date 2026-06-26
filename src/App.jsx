@@ -16,21 +16,21 @@ export default function App() {
 
   const googleMapsUrl = "https://maps.google.com/?q=Lanmadaw+Iron+Market,Yangon";
 
-  const heroImage = "../public/images/hero/hero.jpg";
+  const heroImage = "/images/hero/hero.jpg";
   const shopPhotos = [
-    '../public/images/shop/shop1.jpg',
-    '../public/images/shop/shop2.jpg',
-    '../public/images/shop/shop3.jpg',
-    '../public/images/shop/shop4.jpg',
-    '../public/images/shop/shop5.jpg',
-    '../public/images/shop/shop6.jpg',
+    '/images/shop/shop1.jpg',
+    '/images/shop/shop2.jpg',
+    '/images/shop/shop3.jpg',
+    '/images/shop/shop4.jpg',
+    '/images/shop/shop5.jpg',
+    '/images/shop/shop6.jpg',
   ]
   const productPhotos = [
-    '../public/images/products/product1.jpg',
-    '../public/images/products/product2.jpg',
-    '../public/images/products/product3.jpg',
-    '../public/images/products/product4.jpg',
-    '../public/images/products/product5.jpg',
+    '/images/products/product1.jpg',
+    '/images/products/product2.jpg',
+    '/images/products/product3.jpg',
+    '/images/products/product4.jpg',
+    '/images/products/product5.jpg',
   ];
 
   return (
