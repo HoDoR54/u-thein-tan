@@ -14,7 +14,7 @@ export default function App() {
     setCurrentImage('');
   };
 
-  const googleMapsUrl = "https://maps.google.com/?q=Lanmadaw+Iron+Market,Yangon";
+  const googleMapsUrl = "https://maps.app.goo.gl/YfwkoY9RAWmY1aid7";
 
   const heroImage = "/images/hero/hero.jpg";
   const shopPhotos = [
@@ -43,7 +43,7 @@ export default function App() {
             ဦးသိန်းတန် ပရဆေးဆိုင်
           </h1>
           <p className="max-w-2xl mx-auto mb-8 text-xl leading-relaxed text-gray-600 sm:text-2xl">
-            ဆေးဝါးနှင့် ကျန်းမာရေးဆိုင်ရာ ပစ္စည်းများ ရရှိနိုင်ပါသည်။
+            ပရဆေး ဘာညာ ဘာညာ
           </p>
           <a
             href={googleMapsUrl}
@@ -71,7 +71,7 @@ export default function App() {
       <section className="py-16 bg-emerald-50">
         <div className="max-w-3xl px-4 mx-auto text-center sm:px-6 lg:px-8">
           <p className="text-2xl font-medium leading-relaxed text-gray-800 sm:text-3xl">
-            "ဦးသိန်းတန် ပရဆေးဆိုင်တွင် နေ့စဉ်အသုံးပြု ဆေးဝါးများနှင့် ကျန်းမာရေးဆိုင်ရာ ပစ္စည်းများကို ရရှိနိုင်ပါသည်။"
+            "ပရဆေး ဘာညာ ဘာညာ"
           </p>
         </div>
       </section>
@@ -124,9 +124,17 @@ export default function App() {
         <div className="max-w-3xl px-4 mx-auto text-center sm:px-6 lg:px-8">
           <h2 className="mb-6 text-3xl font-bold text-gray-800">ဆက်သွယ်ရန် နှင့် လိပ်စာ</h2>
           <div className="p-8 mb-8 border shadow-sm bg-emerald-50 border-emerald-100 rounded-2xl">
+            <a
+              href="tel:+959251044791"
+              className="block mb-2 text-lg font-medium text-emerald-700 hover:underline sm:text-xl"
+            >
+              📞 ဖုန်း - ၀၉၂၅၁၀၄၄၇၉၁
+            </a>
+
             <p className="mb-2 text-xl font-medium leading-relaxed text-gray-800 sm:text-2xl">
               ဆိုင်အမှတ် (၁၄၅/၁၄၆) ပထမထပ်၊
             </p>
+
             <p className="text-xl font-medium leading-relaxed text-gray-800 sm:text-2xl">
               လမ်းမတော် သံဈေး။
             </p>
